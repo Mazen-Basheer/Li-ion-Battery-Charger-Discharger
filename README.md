@@ -4,7 +4,7 @@ A single-cell Li-ion (18650) charger and discharger built around an ATmega328P. 
 
 Microcontrollers course project, Faculty of Engineering, Alexandria University.
 
-![Finished board](images/board-final.jpg)
+![Finished board](images/board_final.JPG)
 
 ## Features
 
